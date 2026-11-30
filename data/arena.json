@@ -3,7 +3,7 @@
   "status": "RUNNING",
   "goal_pct": 5.0,
   "stop_pct": -3.0,
-  "updated_at": "2026-11-30T17:26:35.983709+00:00",
+  "updated_at": "2026-11-30T19:40:20.317509+00:00",
   "picks": [
     {
       "trader_id": "chart",
